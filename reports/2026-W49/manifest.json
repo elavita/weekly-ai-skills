@@ -1,0 +1,38 @@
+{
+  "period": "2026-W49",
+  "generated_at": "2026-11-30T09:54:28.672116+00:00",
+  "project_count": 5,
+  "files": [
+    "report.md",
+    "data.json",
+    "xiaohongshu.md",
+    "xiaoheihe.md"
+  ],
+  "images": [
+    {
+      "path": "images/XinaTian-MROffice-505e51fbf6.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/XinaTian/MROffice/main/docs/media/mr-office-demo.webp"
+    },
+    {
+      "path": "images/nexu-io-opengame-75db66651e.png",
+      "source": "本地信息卡",
+      "source_url": null
+    },
+    {
+      "path": "images/DIYgod-pinky-61a11dd6d4.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/DIYgod/pinky/main/assets/readme/demo.gif"
+    },
+    {
+      "path": "images/gary23w-f-ck_data_brokers-e60879a861.png",
+      "source": "本地信息卡",
+      "source_url": null
+    },
+    {
+      "path": "images/JosssphZhou-poki-e116550de6.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-order-demo.gif"
+    }
+  ]
+}

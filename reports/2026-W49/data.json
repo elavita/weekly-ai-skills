@@ -1,0 +1,286 @@
+{
+  "period": "2026-W49",
+  "generated_at": "2026-11-30T09:54:28.672116+00:00",
+  "window_days": 30,
+  "projects": [
+    {
+      "repository": {
+        "node_id": "R_kgDOVpsdPQ",
+        "full_name": "XinaTian/MROffice",
+        "html_url": "https://github.com/XinaTian/MROffice",
+        "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+        "stargazers_count": 5954,
+        "language": "TypeScript",
+        "created_at": "2026-11-10T17:54:07Z",
+        "updated_at": "2026-11-30T09:42:12Z",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "claude-code",
+          "codex",
+          "copilot",
+          "cursor",
+          "document-editor",
+          "docx",
+          "embed",
+          "excel",
+          "mcp",
+          "mcp-server",
+          "microsoft-office-alternative",
+          "office-suite",
+          "pdf-editor",
+          "powerpoint",
+          "pptx",
+          "spreadsheet",
+          "word",
+          "xlsx"
+        ],
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+        "highlights": [
+          "GitHub Stars：5,954",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.\n\n项目：XinaTian/MROffice。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.\n\n项目：XinaTian/MROffice（5,954 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/XinaTian-MROffice-505e51fbf6.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/XinaTian/MROffice/main/docs/media/mr-office-demo.webp"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOV7c0bQ",
+        "full_name": "nexu-io/opengame",
+        "html_url": "https://github.com/nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stargazers_count": 3910,
+        "language": "TypeScript",
+        "created_at": "2026-11-25T10:35:45Z",
+        "updated_at": "2026-11-30T09:52:11Z",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-game-generator",
+          "claude-code",
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "game-development",
+          "game-engine",
+          "indie-game",
+          "local-first",
+          "mcp",
+          "mini-games",
+          "playable-ads",
+          "threejs",
+          "unity",
+          "unreal-engine",
+          "vibe-coding",
+          "wechat-minigame"
+        ],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "highlights": [
+          "GitHub Stars：3,910",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).\n\n项目：nexu-io/opengame。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).\n\n项目：nexu-io/opengame（3,910 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/nexu-io-opengame-75db66651e.png",
+        "source": "本地信息卡",
+        "source_url": null
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOVlaZYQ",
+        "full_name": "DIYgod/pinky",
+        "html_url": "https://github.com/DIYgod/pinky",
+        "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+        "stargazers_count": 2903,
+        "language": "Go",
+        "created_at": "2026-11-06T16:53:14Z",
+        "updated_at": "2026-11-30T09:27:33Z",
+        "topics": [
+          "ai-agent",
+          "android",
+          "claude-code",
+          "ios",
+          "iphone",
+          "mcp",
+          "mcp-server",
+          "phone-automation"
+        ],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+        "highlights": [
+          "GitHub Stars：2,903",
+          "主要语言：Go",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.\n\n项目：DIYgod/pinky。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.\n\n项目：DIYgod/pinky（2,903 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/DIYgod-pinky-61a11dd6d4.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/DIYgod/pinky/main/assets/readme/demo.gif"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOV9PUog",
+        "full_name": "gary23w/f-ck_data_brokers",
+        "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stargazers_count": 2648,
+        "language": "Python",
+        "created_at": "2026-11-26T17:53:07Z",
+        "updated_at": "2026-11-30T09:53:36Z",
+        "topics": [
+          "ccpa",
+          "cli",
+          "data-brokers",
+          "data-deletion",
+          "gdpr",
+          "lgpd",
+          "mcp",
+          "mcp-server",
+          "opt-out",
+          "personal-data",
+          "pipeda",
+          "privacy",
+          "privacy-tools",
+          "python"
+        ],
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "highlights": [
+          "GitHub Stars：2,648",
+          "主要语言：Python",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.\n\n项目：gary23w/f-ck_data_brokers。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.\n\n项目：gary23w/f-ck_data_brokers（2,648 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/gary23w-f-ck_data_brokers-e60879a861.png",
+        "source": "本地信息卡",
+        "source_url": null
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOVkGvGA",
+        "full_name": "JosssphZhou/poki",
+        "html_url": "https://github.com/JosssphZhou/poki",
+        "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+        "stargazers_count": 2343,
+        "language": "Swift",
+        "created_at": "2026-11-05T15:04:31Z",
+        "updated_at": "2026-11-30T09:38:48Z",
+        "topics": [
+          "ai-agents",
+          "ai-assistant",
+          "automation",
+          "claude-code",
+          "computer-use",
+          "gui-agent",
+          "ios",
+          "ios-app",
+          "iphone",
+          "llm",
+          "mcp",
+          "mobile-agent",
+          "model-context-protocol",
+          "open-source",
+          "phone-agent",
+          "swift",
+          "voice-assistant"
+        ],
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
+        "highlights": [
+          "GitHub Stars：2,343",
+          "主要语言：Swift",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.\n\n项目：JosssphZhou/poki。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.\n\n项目：JosssphZhou/poki（2,343 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/JosssphZhou-poki-e116550de6.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/JosssphZhou/poki/main/docs/images/poki-order-demo.gif"
+      }
+    }
+  ]
+}
