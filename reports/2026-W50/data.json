@@ -1,0 +1,268 @@
+{
+  "period": "2026-W50",
+  "generated_at": "2026-12-07T09:53:29.937753+00:00",
+  "window_days": 30,
+  "projects": [
+    {
+      "repository": {
+        "node_id": "R_kgDOWEgLcw",
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stargazers_count": 11914,
+        "language": "Rust",
+        "created_at": "2026-12-02T18:09:07Z",
+        "updated_at": "2026-12-07T09:53:25Z",
+        "topics": [
+          "3d",
+          "3mf",
+          "ai-agents",
+          "cad",
+          "gltf",
+          "mcp",
+          "rust",
+          "step"
+        ],
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "highlights": [
+          "GitHub Stars：11,914",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n项目：wrong-nebula/forma。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server\n\n项目：wrong-nebula/forma（11,914 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/wrong-nebula-forma-4400fa185f.png",
+        "source": "本地信息卡",
+        "source_url": null
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOVo5wFA",
+        "full_name": "simplexai-labs/linger",
+        "html_url": "https://github.com/simplexai-labs/linger",
+        "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+        "stargazers_count": 6326,
+        "language": "TypeScript",
+        "created_at": "2026-11-10T03:50:38Z",
+        "updated_at": "2026-12-07T09:28:31Z",
+        "topics": [
+          "agent-teams",
+          "ai-agent",
+          "desktop-app",
+          "local-ai",
+          "local-llm",
+          "mcp",
+          "memory",
+          "open-source",
+          "personal-agent",
+          "polystrata",
+          "proactive-agent",
+          "proactive-ai",
+          "self-hosted",
+          "voice-assistant"
+        ],
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+        "highlights": [
+          "GitHub Stars：6,326",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.\n\n项目：simplexai-labs/linger。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.\n\n项目：simplexai-labs/linger（6,326 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/simplexai-labs-linger-52b35f7bf1.png",
+        "source": "本地信息卡",
+        "source_url": null
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOV2wQ7g",
+        "full_name": "qianyiai/KuroCat",
+        "html_url": "https://github.com/qianyiai/KuroCat",
+        "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+        "stargazers_count": 3044,
+        "language": "TypeScript",
+        "created_at": "2026-11-21T15:49:31Z",
+        "updated_at": "2026-12-07T09:26:08Z",
+        "topics": [
+          "3d",
+          "ai-companion",
+          "android",
+          "bongo-cat",
+          "bongocat",
+          "claude-code",
+          "codex",
+          "cross-platform",
+          "desktop-pet",
+          "keyboard-visualizer",
+          "kurocat",
+          "linux",
+          "macos",
+          "mcp",
+          "obs-studio",
+          "open-source",
+          "rust",
+          "tauri",
+          "typing-cat",
+          "windows"
+        ],
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+        "highlights": [
+          "GitHub Stars：3,044",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)\n\n项目：qianyiai/KuroCat。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)\n\n项目：qianyiai/KuroCat（3,044 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/qianyiai-KuroCat-71dcf4cc80.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/qianyiai/KuroCat/main/docs/hero-demo.webp"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWDaUMw",
+        "full_name": "openai/mcpfs",
+        "html_url": "https://github.com/openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "stargazers_count": 2763,
+        "language": "Rust",
+        "created_at": "2026-12-01T22:52:12Z",
+        "updated_at": "2026-12-07T09:50:10Z",
+        "topics": [],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：MCP Filesystem Tools",
+        "highlights": [
+          "GitHub Stars：2,763",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：MCP Filesystem Tools\n\n项目：openai/mcpfs。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：MCP Filesystem Tools\n\n项目：openai/mcpfs（2,763 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/openai-mcpfs-fcef87e68b.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/openai/mcpfs"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOVnleRw",
+        "full_name": "agentes-chat/agentes-chat",
+        "html_url": "https://github.com/agentes-chat/agentes-chat",
+        "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+        "stargazers_count": 2234,
+        "language": "TypeScript",
+        "created_at": "2026-11-09T00:50:28Z",
+        "updated_at": "2026-12-07T08:21:49Z",
+        "topics": [
+          "agentic-ai",
+          "ai-agents",
+          "browser-automation",
+          "chat",
+          "claude",
+          "claude-code",
+          "codex",
+          "collaboration",
+          "computer-use",
+          "docker-compose",
+          "gemini",
+          "grok",
+          "grok-bot-alternative",
+          "human-in-the-loop",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "openai",
+          "self-hosted",
+          "team-chat"
+        ],
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+        "highlights": [
+          "GitHub Stars：2,234",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.\n\n项目：agentes-chat/agentes-chat。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.\n\n项目：agentes-chat/agentes-chat（2,234 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/agentes-chat-agentes-chat-3c337da1be.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/agentes-chat/agentes-chat"
+      }
+    }
+  ]
+}

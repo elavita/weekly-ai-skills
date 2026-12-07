@@ -1,0 +1,38 @@
+{
+  "period": "2026-W50",
+  "generated_at": "2026-12-07T09:53:29.937753+00:00",
+  "project_count": 5,
+  "files": [
+    "report.md",
+    "data.json",
+    "xiaohongshu.md",
+    "xiaoheihe.md"
+  ],
+  "images": [
+    {
+      "path": "images/wrong-nebula-forma-4400fa185f.png",
+      "source": "本地信息卡",
+      "source_url": null
+    },
+    {
+      "path": "images/simplexai-labs-linger-52b35f7bf1.png",
+      "source": "本地信息卡",
+      "source_url": null
+    },
+    {
+      "path": "images/qianyiai-KuroCat-71dcf4cc80.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/qianyiai/KuroCat/main/docs/hero-demo.webp"
+    },
+    {
+      "path": "images/openai-mcpfs-fcef87e68b.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/openai/mcpfs"
+    },
+    {
+      "path": "images/agentes-chat-agentes-chat-3c337da1be.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/agentes-chat/agentes-chat"
+    }
+  ]
+}
