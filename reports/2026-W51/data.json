@@ -1,0 +1,253 @@
+{
+  "period": "2026-W51",
+  "generated_at": "2026-12-14T15:44:56.614907+00:00",
+  "window_days": 30,
+  "projects": [
+    {
+      "repository": {
+        "node_id": "R_kgDOV3vhqQ",
+        "full_name": "clipy-recorder/clipy",
+        "html_url": "https://github.com/clipy-recorder/clipy",
+        "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+        "stargazers_count": 3636,
+        "language": "Rust",
+        "created_at": "2026-11-22T16:08:49Z",
+        "updated_at": "2026-12-14T15:44:44Z",
+        "topics": [
+          "agent-readable",
+          "ai-agents",
+          "ai-screen-recorder",
+          "arec",
+          "claude-code",
+          "claude-code-plugin",
+          "codex",
+          "cursor",
+          "local-first",
+          "macos",
+          "mcp-server",
+          "privacy",
+          "rust",
+          "screen-recorder",
+          "screen-recording",
+          "tauri",
+          "transcription",
+          "typescript",
+          "video-to-markdown",
+          "windows"
+        ],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+        "highlights": [
+          "GitHub Stars：3,636",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.\n\n项目：clipy-recorder/clipy。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.\n\n项目：clipy-recorder/clipy（3,636 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/clipy-recorder-clipy-057d527dd5.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/clipy-recorder/clipy"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWJy3pA",
+        "full_name": "sai2fast/zword",
+        "html_url": "https://github.com/sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stargazers_count": 2933,
+        "language": "Rust",
+        "created_at": "2026-12-07T06:58:03Z",
+        "updated_at": "2026-12-14T15:29:59Z",
+        "topics": [],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "highlights": [
+          "GitHub Stars：2,933",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.\n\n项目：sai2fast/zword。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.\n\n项目：sai2fast/zword（2,933 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/sai2fast-zword-dd9c2708ac.png",
+        "source": "本地信息卡",
+        "source_url": null
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWEIPyg",
+        "full_name": "mrnote-ai/MRNote",
+        "html_url": "https://github.com/mrnote-ai/MRNote",
+        "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+        "stargazers_count": 2897,
+        "language": "TypeScript",
+        "created_at": "2026-12-02T12:46:30Z",
+        "updated_at": "2026-12-14T15:35:27Z",
+        "topics": [
+          "ai",
+          "app",
+          "crdt",
+          "docx",
+          "editor",
+          "electron",
+          "knowledge-base",
+          "markdown",
+          "mcp",
+          "miro",
+          "notes",
+          "notion",
+          "notion-alternative",
+          "office-suite",
+          "pptx",
+          "table",
+          "whiteboard",
+          "wiki",
+          "workspace",
+          "xlsx"
+        ],
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+        "highlights": [
+          "GitHub Stars：2,897",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).\n\n项目：mrnote-ai/MRNote。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).\n\n项目：mrnote-ai/MRNote（2,897 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/mrnote-ai-MRNote-5a749aece9.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/mrnote-ai/MRNote/main/docs/screenshots/canvas.webp"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOV9Nzgw",
+        "full_name": "sol1560/Captae",
+        "html_url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "stargazers_count": 2446,
+        "language": "Rust",
+        "created_at": "2026-11-26T17:28:47Z",
+        "updated_at": "2026-12-14T15:09:54Z",
+        "topics": [
+          "browser-extension",
+          "downloader",
+          "mcp",
+          "media-library",
+          "rust",
+          "tauri",
+          "video-downloader",
+          "yt-dlp"
+        ],
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "highlights": [
+          "GitHub Stars：2,446",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants\n\n项目：sol1560/Captae。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants\n\n项目：sol1560/Captae（2,446 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/sol1560-Captae-2eacd2dc9f.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/downloads.png"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWIzv4w",
+        "full_name": "QwinkleTee/fastsh",
+        "html_url": "https://github.com/QwinkleTee/fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "stargazers_count": 2183,
+        "language": "Rust",
+        "created_at": "2026-12-06T10:15:16Z",
+        "updated_at": "2026-12-14T15:08:33Z",
+        "topics": [],
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "highlights": [
+          "GitHub Stars：2,183",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe\n\n项目：QwinkleTee/fastsh。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe\n\n项目：QwinkleTee/fastsh（2,183 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/QwinkleTee-fastsh-8cfd1d5c8b.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/QwinkleTee/fastsh/main/docs/showcase.gif"
+      }
+    }
+  ]
+}

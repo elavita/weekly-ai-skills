@@ -1,0 +1,38 @@
+{
+  "period": "2026-W51",
+  "generated_at": "2026-12-14T15:44:56.614907+00:00",
+  "project_count": 5,
+  "files": [
+    "report.md",
+    "data.json",
+    "xiaohongshu.md",
+    "xiaoheihe.md"
+  ],
+  "images": [
+    {
+      "path": "images/clipy-recorder-clipy-057d527dd5.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/clipy-recorder/clipy"
+    },
+    {
+      "path": "images/sai2fast-zword-dd9c2708ac.png",
+      "source": "本地信息卡",
+      "source_url": null
+    },
+    {
+      "path": "images/mrnote-ai-MRNote-5a749aece9.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/mrnote-ai/MRNote/main/docs/screenshots/canvas.webp"
+    },
+    {
+      "path": "images/sol1560-Captae-2eacd2dc9f.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/downloads.png"
+    },
+    {
+      "path": "images/QwinkleTee-fastsh-8cfd1d5c8b.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/QwinkleTee/fastsh/main/docs/showcase.gif"
+    }
+  ]
+}
