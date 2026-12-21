@@ -1,0 +1,38 @@
+{
+  "period": "2026-W52",
+  "generated_at": "2026-12-21T07:19:36.607914+00:00",
+  "project_count": 5,
+  "files": [
+    "report.md",
+    "data.json",
+    "xiaohongshu.md",
+    "xiaoheihe.md"
+  ],
+  "images": [
+    {
+      "path": "images/walidboulanouar-freefall-ffb32ede6a.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/walidboulanouar/freefall"
+    },
+    {
+      "path": "images/lymvista-DeskDive-6e01fdd18f.png",
+      "source": "README",
+      "source_url": "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif"
+    },
+    {
+      "path": "images/Bndrwe-bob-818ca19646.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/Bndrwe/bob"
+    },
+    {
+      "path": "images/nexu-io-opentv-3f286b395c.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/nexu-io/opentv"
+    },
+    {
+      "path": "images/Sudhendra-pretrain-index-24153c5f4f.png",
+      "source": "GitHub Open Graph",
+      "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/Sudhendra/pretrain-index"
+    }
+  ]
+}

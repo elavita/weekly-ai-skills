@@ -1,0 +1,283 @@
+{
+  "period": "2026-W52",
+  "generated_at": "2026-12-21T07:19:36.607914+00:00",
+  "window_days": 7,
+  "projects": [
+    {
+      "repository": {
+        "node_id": "R_kgDOWTsu2g",
+        "full_name": "walidboulanouar/freefall",
+        "html_url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stargazers_count": 36939,
+        "language": "Python",
+        "created_at": "2026-12-15T00:03:35Z",
+        "updated_at": "2026-12-21T07:19:25Z",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini",
+          "linux",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "screen-agent",
+          "skydive-alternative",
+          "swift",
+          "swiftui",
+          "voice-assistant",
+          "voice-control",
+          "windows"
+        ],
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "highlights": [
+          "GitHub Stars：36,939",
+          "主要语言：Python",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\n项目：walidboulanouar/freefall。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\n\n项目：walidboulanouar/freefall（36,939 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/walidboulanouar-freefall-ffb32ede6a.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/walidboulanouar/freefall"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWUMgTw",
+        "full_name": "lymvista/DeskDive",
+        "html_url": "https://github.com/lymvista/DeskDive",
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "stargazers_count": 4652,
+        "language": "Rust",
+        "created_at": "2026-12-15T09:45:49Z",
+        "updated_at": "2026-12-21T07:18:54Z",
+        "topics": [
+          "codex",
+          "computer-use",
+          "computer-use-agent",
+          "deepseek",
+          "desktop-agent",
+          "desktop-automation",
+          "gemini-live",
+          "gui-agent",
+          "linux",
+          "macos",
+          "mcp",
+          "ollama",
+          "openai-skydive",
+          "rust",
+          "skydive",
+          "skydive-alternative",
+          "voice-control",
+          "windows"
+        ],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "highlights": [
+          "GitHub Stars：4,652",
+          "主要语言：Rust",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.\n\n项目：lymvista/DeskDive。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.\n\n项目：lymvista/DeskDive（4,652 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/lymvista-DeskDive-6e01fdd18f.png",
+        "source": "README",
+        "source_url": "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWY8TsA",
+        "full_name": "Bndrwe/bob",
+        "html_url": "https://github.com/Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+        "stargazers_count": 2545,
+        "language": "Python",
+        "created_at": "2026-12-18T20:56:48Z",
+        "updated_at": "2026-12-21T07:15:52Z",
+        "topics": [
+          "3d",
+          "agents",
+          "ai-agents",
+          "cad",
+          "llm-tools",
+          "mcp",
+          "path-tracing",
+          "rattle",
+          "render",
+          "rendering"
+        ],
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+        "highlights": [
+          "GitHub Stars：2,545",
+          "主要语言：Python",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.\n\n项目：Bndrwe/bob。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.\n\n项目：Bndrwe/bob（2,545 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/Bndrwe-bob-818ca19646.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/Bndrwe/bob"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWTR-4Q",
+        "full_name": "nexu-io/opentv",
+        "html_url": "https://github.com/nexu-io/opentv",
+        "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+        "stargazers_count": 1868,
+        "language": "TypeScript",
+        "created_at": "2026-12-14T16:35:31Z",
+        "updated_at": "2026-12-21T07:09:59Z",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "claude-code",
+          "codex",
+          "deepseek",
+          "deepseek-harness",
+          "dramabox",
+          "dsh",
+          "dsh-plugin",
+          "ffmpeg",
+          "higgsfield-alternative",
+          "libtv-alternative",
+          "local-first",
+          "mcp",
+          "minimax",
+          "motion-comic",
+          "reelshort",
+          "short-drama",
+          "video-generation"
+        ],
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+        "highlights": [
+          "GitHub Stars：1,868",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\n项目：nexu-io/opentv。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.\n\n项目：nexu-io/opentv（1,868 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/nexu-io-opentv-3f286b395c.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/nexu-io/opentv"
+      }
+    },
+    {
+      "repository": {
+        "node_id": "R_kgDOWaCt-g",
+        "full_name": "Sudhendra/pretrain-index",
+        "html_url": "https://github.com/Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stargazers_count": 1260,
+        "language": "TypeScript",
+        "created_at": "2026-12-19T21:14:14Z",
+        "updated_at": "2026-12-21T07:19:33Z",
+        "topics": [
+          "ai-agents",
+          "cloudflare-pages",
+          "foundation-models",
+          "knowledge-base",
+          "llm",
+          "machine-learning",
+          "mcp",
+          "mcp-server",
+          "multimodal",
+          "pretraining"
+        ],
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        }
+      },
+      "copy": {
+        "summary": "这是一个值得进一步了解的 AI 项目；原始简介：Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "highlights": [
+          "GitHub Stars：1,260",
+          "主要语言：TypeScript",
+          "内容来自公开仓库元数据，发布前建议人工核对 README。"
+        ],
+        "use_cases": [
+          "评估其在 AI Agent、MCP 或开发工具工作流中的适用性"
+        ],
+        "xiaohongshu": "这是一个值得进一步了解的 AI 项目；原始简介：Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\n项目：Sudhendra/pretrain-index。发布前请先核对许可证和数据安全要求。",
+        "xiaoheihe": "这是一个值得进一步了解的 AI 项目；原始简介：Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP\n\n项目：Sudhendra/pretrain-index（1,260 Stars）。",
+        "generation": "fallback"
+      },
+      "image": {
+        "path": "images/Sudhendra-pretrain-index-24153c5f4f.png",
+        "source": "GitHub Open Graph",
+        "source_url": "https://opengraph.githubassets.com/ai-skill-weekly/Sudhendra/pretrain-index"
+      }
+    }
+  ]
+}
